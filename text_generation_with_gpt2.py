@@ -12,7 +12,7 @@ Original file is located at
 
 import gradio as gr
 import tensorflow as tf
-from transformers import TFGPT2LMHeadModel, GPT2Tokenize
+from transformers import TFGPT2LMHeadModel, GPT2Tokenizer
 
 from transformers import GPT2Tokenizer, GPT2LMHeadModel
 
